@@ -20,7 +20,7 @@ Multi-module Spring Boot / Spring Cloud backend: **8 services + a shared contrac
 - **Transactional outbox + RabbitMQ** for reliable registration events, with DLQ replay
 - Database-per-service: PostgreSQL (Flyway migrations) and MongoDB for the product catalog
 - Stock reservation and checkout flow across catalog, inventory and order services
-- Docker Compose setup, Next.js + TypeScript frontend
+- One-command Docker Compose setup, GitHub Actions CI with Testcontainers
 
 `Java 21` `Spring Boot 3` `Spring Cloud` `RabbitMQ` `PostgreSQL` `MongoDB` `Flyway` `Docker`
 
